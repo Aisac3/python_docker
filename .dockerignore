@@ -1,0 +1,41 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv
+.venv
+env
+.env
+*.egg-info
+.eggs
+dist
+build
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Local / dev
+*.sqlite3
+*.db
+/staticfiles/
+node_modules
+*.log
+
+# Docs (optional)
+docs
+*.md
+!README.md
+
+# Docker (avoid copying into image)
+Dockerfile*
+docker-compose*
+.dockerignore
